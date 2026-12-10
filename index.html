@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edward Watson</title>
+<meta name="description" content="Small web apps by Edward Watson: a UK paint colour finder and an interval sight-singing trainer.">
+<style>
+:root{--bg:#f6f2ea;--ink:#231f1a;--muted:#5f584f;--card:#fffdf8;--accent:#b8452f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:64px 24px 48px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+.lede{color:var(--muted);max-width:580px;margin:0 0 48px;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px}
+.card{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink);outline:none}
+.card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-bottom:2px solid var(--ink);display:block;background:#eee}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.2;margin:0}
+.body p{margin:0;color:var(--muted)}
+.go{margin-top:auto;padding-top:12px;font-weight:600;color:var(--accent)}
+footer{max-width:1040px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Edward Watson</h1>
+<p class="lede">A few small web apps I've built. Both are free and run in your browser on a phone, tablet or computer.</p>
+<div class="grid">
+<a class="card" href="/PaintColours/">
+<img src="paint-colour-finder.jpg" width="1364" height="896" alt="Screenshot of the UK Paint Colour Finder showing an example kitchen scheme of eight paint colours">
+<div class="body">
+<h2>UK Paint Colour Finder</h2>
+<p>Browse named paints from Farrow &amp; Ball, Little Greene and Lick, then build a 60-30-10 room scheme that allows for which way the room faces.</p>
+<span class="go">Open the colour finder &rarr;</span>
+</div>
+</a>
+<a class="card" href="/SingIntervals/">
+<img src="singintervals.jpg" width="1364" height="896" alt="Screenshot of SingIntervals showing voice-part choices and ten interval levels">
+<div class="body">
+<h2>SingIntervals</h2>
+<p>Sight-singing practice for choir singers: hear one note, sing the next. Pick bass, tenor, alto or soprano and work up from thirds to sevenths and the octave.</p>
+<span class="go">Start singing &rarr;</span>
+</div>
+</a>
+</div>
+</main>
+<footer>&copy; 2026 Edward Watson</footer>
+</body>
+</html>
