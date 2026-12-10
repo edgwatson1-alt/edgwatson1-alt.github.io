@@ -15,7 +15,7 @@ h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,6vw,3.8rem
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px}
 .card{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .card:hover,.card:focus-visible{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink);outline:none}
-.card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-bottom:2px solid var(--ink);display:block;background:#eee}
+.shot{overflow:hidden;border-bottom:2px solid var(--ink)}.card:nth-child(1) img{transform:scale(1.15)}.card:nth-child(2) img{transform:scale(1.9)}.card img{transform-origin:50% 0;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block;background:#eee}
 .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
 h2{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.2;margin:0}
 .body p{margin:0;color:var(--muted)}
@@ -29,7 +29,7 @@ footer{max-width:1040px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 <p class="lede">A few small web apps I've built. Both are free and run in your browser on a phone, tablet or computer.</p>
 <div class="grid">
 <a class="card" href="/PaintColours/">
-<img src="paint-colour-finder.jpg" width="1364" height="896" alt="Screenshot of the UK Paint Colour Finder showing an example kitchen scheme of eight paint colours">
+<div class="shot"><img src="paint-colour-finder.jpg" width="1364" height="896" alt="Screenshot of the UK Paint Colour Finder showing an example kitchen scheme of eight paint colours"></div>
 <div class="body">
 <h2>UK Paint Colour Finder</h2>
 <p>Browse named paints from Farrow &amp; Ball, Little Greene and Lick, then build a 60-30-10 room scheme that allows for which way the room faces.</p>
@@ -37,7 +37,7 @@ footer{max-width:1040px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 </div>
 </a>
 <a class="card" href="/SingIntervals/">
-<img src="singintervals.jpg" width="1364" height="896" alt="Screenshot of SingIntervals showing voice-part choices and ten interval levels">
+<div class="shot"><img src="singintervals.jpg" width="1364" height="896" alt="Screenshot of SingIntervals showing voice-part choices and ten interval levels"></div>
 <div class="body">
 <h2>SingIntervals</h2>
 <p>Sight-singing practice for choir singers: hear one note, sing the next. Pick bass, tenor, alto or soprano and work up from thirds to sevenths and the octave.</p>
