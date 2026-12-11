@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Paint Colour Finder has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://edwardwatson.com/PaintColourFinder/">
+<meta http-equiv="refresh" content="0; url=/PaintColourFinder/">
+<script>
+// The colour finder moved from /PaintColours/ to /PaintColourFinder/. Keep any #page link,
+// and drop the old offline helper so it stops answering for the old address.
+navigator.serviceWorker?.getRegistrations().then(rs => rs.forEach(r => { if (r.scope.endsWith('/PaintColours/')) r.unregister() })).catch(() => {})
+location.replace('/PaintColourFinder/' + location.hash)
+</script>
+</head>
+<body>
+<p>Paint Colour Finder has moved to <a href="/PaintColourFinder/">edwardwatson.com/PaintColourFinder</a>.</p>
+</body>
+</html>
